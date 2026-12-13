@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="spaceBg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#070B14" />
+    </radialGradient>
+    <linearGradient id="jupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+    <linearGradient id="hullGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#spaceBg)" />
+  <circle cx="290" cy="210" r="118" fill="url(#jupGrad)" opacity="0.92" />
+  <ellipse cx="290" cy="210" rx="164" ry="34" fill="none" stroke="#38BDF8" stroke-width="10" transform="rotate(-18 290 210)" opacity="0.7" />
+  <circle cx="152" cy="316" r="32" fill="#BAE6FD" />
+  <g transform="translate(216 146) rotate(22 40 110)">
+    <path d="M40 0 C62 36 68 88 68 156 L12 156 C12 88 18 36 40 0 Z" fill="url(#hullGrad)" />
+    <rect x="20" y="72" width="40" height="14" fill="#EA580C" />
+    <path d="M12 126 L-12 164 L16 156 Z" fill="#EA580C" />
+    <path d="M68 126 L92 164 L64 156 Z" fill="#EA580C" />
+    <circle cx="40" cy="52" r="10" fill="#38BDF8" />
+    <path d="M24 158 L40 202 L56 158 Z" fill="#F59E0B" />
+  </g>
+</svg>

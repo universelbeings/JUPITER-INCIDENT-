@@ -1,0 +1,8 @@
+{
+  "name": "Remix Jupiter Incident: Europa Siege",
+  "description": "Survive a chaotic lunar expedition alongside famous streamers and battle Keis in an intense sci-fi shooter experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
